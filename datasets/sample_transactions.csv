@@ -1,0 +1,9 @@
+transaction_id,amount,merchant_category,channel,customer_state,merchant_state,transaction_hour,velocity_1h,avg_customer_spend,device_match,card_present,is_fraud
+TXN-1001,450.25,electronics,ecommerce,TX,CA,23,7,80.50,False,False,1
+TXN-1002,32.10,grocery,pos,TX,TX,14,1,45.00,True,True,0
+TXN-1003,1200.00,jewelry,ecommerce,CA,NY,2,9,110.00,False,False,1
+TXN-1004,18.75,coffee,pos,NY,NY,9,1,25.00,True,True,0
+TXN-1005,275.40,travel,mobile,FL,NV,4,6,70.00,False,False,1
+TXN-1006,64.99,restaurant,pos,IL,IL,19,2,55.00,True,True,0
+TXN-1007,89.90,retail,ecommerce,WA,WA,16,2,75.00,True,False,0
+TXN-1008,980.00,electronics,ecommerce,TX,NY,1,8,90.00,False,False,1
